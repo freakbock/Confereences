@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Conference App</string>
+    <string name="home">Home</string>
+    <string name="schedule">Schedule</string>
+    <string name="speakers">Speakers</string>
+    <string name="favorites">Favorites</string>
+    <string name="session_details">Session Details</string>
+    <string name="speaker_details">Speaker Details</string>
+    <string name="loading">Loading...</string>
+    <string name="error">Error occurred</string>
+    <string name="no_sessions">No sessions scheduled</string>
+    <string name="no_speakers">No speakers available</string>
+    <string name="add_to_favorites">Add to Favorites</string>
+    <string name="remove_from_favorites">Remove from Favorites</string>
+    <string name="mark_as_attended">Mark as Attended</string>
+    <string name="mark_as_not_attended">Mark as Not Attended</string>
+</resources>
